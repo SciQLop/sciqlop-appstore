@@ -1,6 +1,6 @@
 name: Claude
 type: plugin
-description: Claude chat dock for SciQLop (powered by Claude Code CLI via the Claude Agent SDK)
+description: 'Claude chat dock for SciQLop. Needs a Claude account (Pro, Max, Team or Enterprise): you sign in from SciQLop after the install, no API key and no terminal needed.'
 author: Alexis Jeandet
 license: MIT
 github: SciQLop/sciqlop-plugins
@@ -25,3 +25,6 @@ versions:
 - version: 0.2.3
   sciqlop: '>=0.13,<0.15'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_claude/v0.2.3/sciqlop_claude-0.2.3-py3-none-any.whl
+- version: 0.2.5
+  sciqlop: '>=0.13,<0.16'
+  pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_claude/v0.2.5/sciqlop_claude-0.2.5-py3-none-any.whl
