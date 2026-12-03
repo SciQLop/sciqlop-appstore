@@ -1,0 +1,15 @@
+name: Mistral Vibe
+type: plugin
+description: Mistral Vibe chat dock for SciQLop (drives the Mistral Vibe CLI over ACP; SciQLop installs the CLI per workspace)
+author: Alexis Jeandet
+license: MIT
+github: SciQLop/sciqlop-plugins
+tags:
+- agent
+- chat
+- llm
+- mistral
+versions:
+- version: 0.2.2
+  sciqlop: '>=0.14.2,<0.16'
+  pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_vibe/v0.2.2/sciqlop_vibe-0.2.2-py3-none-any.whl
