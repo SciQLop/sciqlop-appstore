@@ -11,5 +11,5 @@ tags:
 - mistral
 versions:
 - version: 0.2.2
-  sciqlop: '>=0.14.2,<0.16'
+  sciqlop: '>=0.15,<0.16'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_vibe/v0.2.2/sciqlop_vibe-0.2.2-py3-none-any.whl
