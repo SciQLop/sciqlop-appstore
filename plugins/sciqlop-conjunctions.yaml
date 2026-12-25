@@ -1,0 +1,18 @@
+name: Conjunctions
+type: plugin
+description: Find when spacecraft are aligned, see the same plasma or are magnetically connected, and save it as a catalog
+author: Alexis Jeandet
+license: MIT
+github: SciQLop/sciqlop-plugins
+tags:
+- conjunctions
+- orbits
+- catalogs
+- solar wind
+image: https://sciqlop.github.io/sciqlop-appstore/assets/sciqlop-conjunctions/card.png
+screenshots:
+- https://sciqlop.github.io/sciqlop-appstore/assets/sciqlop-conjunctions/card.png
+versions:
+- version: 0.1.0
+  sciqlop: '>=0.15,<0.16'
+  pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_conjunctions/v0.1.0/sciqlop_conjunctions-0.1.0-py3-none-any.whl
