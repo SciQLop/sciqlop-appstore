@@ -45,3 +45,6 @@ versions:
 - version: 0.8.0
   sciqlop: '>=0.12,<0.16'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_msa/v0.8.0/sciqlop_msa-0.8.0-py3-none-any.whl
+- version: 0.9.0
+  sciqlop: '>=0.12,<0.16'
+  pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_msa/v0.9.0/sciqlop_msa-0.9.0-py3-none-any.whl
