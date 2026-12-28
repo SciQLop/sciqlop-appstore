@@ -37,3 +37,6 @@ versions:
 - version: 0.2.8
   sciqlop: '>=0.13,<0.16'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_claude/v0.2.8/sciqlop_claude-0.2.8-py3-none-any.whl
+- version: 0.2.9
+  sciqlop: '>=0.13,<0.16'
+  pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_claude/v0.2.9/sciqlop_claude-0.2.9-py3-none-any.whl
