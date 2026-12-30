@@ -16,38 +16,38 @@ versions:
   sciqlop: '>=0.12,<0.14'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_sismo/v0.2.0/sciqlop_sismo-0.2.0-py3-none-any.whl
 - version: 0.3.0
-  sciqlop: '>=0.12,<0.14'
+  sciqlop: '>=0.13,<0.14'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_sismo/v0.3.0/sciqlop_sismo-0.3.0-py3-none-any.whl
 - version: 0.3.1
-  sciqlop: '>=0.12,<0.14'
+  sciqlop: '>=0.13,<0.14'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_sismo/v0.3.1/sciqlop_sismo-0.3.1-py3-none-any.whl
 - version: 0.3.2
-  sciqlop: '>=0.12,<0.14'
+  sciqlop: '>=0.13,<0.14'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_sismo/v0.3.2/sciqlop_sismo-0.3.2-py3-none-any.whl
 - version: 0.3.3
-  sciqlop: '>=0.12,<0.15'
+  sciqlop: '>=0.13,<0.15'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_sismo/v0.3.3/sciqlop_sismo-0.3.3-py3-none-any.whl
 - version: 0.3.4
-  sciqlop: '>=0.12,<0.15'
+  sciqlop: '>=0.13,<0.15'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_sismo/v0.3.4/sciqlop_sismo-0.3.4-py3-none-any.whl
 - version: 0.3.5
-  sciqlop: '>=0.12,<0.15'
+  sciqlop: '>=0.13,<0.15'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_sismo/v0.3.5/sciqlop_sismo-0.3.5-py3-none-any.whl
 - version: 0.4.0
-  sciqlop: '>=0.12,<0.15'
+  sciqlop: '>=0.13,<0.15'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_sismo/v0.4.0/sciqlop_sismo-0.4.0-py3-none-any.whl
 - version: 0.4.1
-  sciqlop: '>=0.12,<0.15'
+  sciqlop: '>=0.13,<0.15'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_sismo/v0.4.1/sciqlop_sismo-0.4.1-py3-none-any.whl
 - version: 0.4.2
-  sciqlop: '>=0.12,<0.15'
+  sciqlop: '>=0.13,<0.15'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_sismo/v0.4.2/sciqlop_sismo-0.4.2-py3-none-any.whl
 - version: 0.4.3
-  sciqlop: '>=0.12,<0.15'
+  sciqlop: '>=0.13,<0.15'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_sismo/v0.4.3/sciqlop_sismo-0.4.3-py3-none-any.whl
 - version: 0.5.0
-  sciqlop: '>=0.12,<0.16'
+  sciqlop: '>=0.13,<0.16'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_sismo/v0.5.0/sciqlop_sismo-0.5.0-py3-none-any.whl
 - version: 0.5.1
-  sciqlop: '>=0.12,<0.16'
+  sciqlop: '>=0.13,<0.16'
   pip: https://github.com/SciQLop/sciqlop-plugins/releases/download/sciqlop_sismo/v0.5.1/sciqlop_sismo-0.5.1-py3-none-any.whl
